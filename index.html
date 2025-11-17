@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vahe Gasparyan — Portfolio</title>
+  <meta name="description" content="Portfolio of product designer Vahe Gasparyan: text tools, typography, and templates.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header and primary navigation -->
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Vahe Gasparyan</h1>
+      <p class="site-subtitle">Senior Product Designer · Text Systems · Picsart</p>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main id="main-content">
+    <!-- About section -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">About</h2>
+        <p>I am a product designer with 12+ years of experience. I specialize in text editors, font discovery, and improving tool and template findability.</p>
+        <ul class="bullets">
+          <li>Focus areas: Text Choosers, Text Editing, Font List Representation.</li>
+          <li>Metrics: increase tool usage and preset application conversion.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects section -->
+    <section id="projects" class="section section-alt" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projects</h2>
+
+        <article class="card">
+          <h3>Font Chooser UX</h3>
+          <p>Live font rendering for user text, improved navigation, tags, and styles.</p>
+          <ul class="tags">
+            <li>Typography</li><li>Discovery</li><li>Presets</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Template Badging</h3>
+          <p>Badging system to help users pick templates by intent and genre. Faster selection and higher CTR.</p>
+          <ul class="tags">
+            <li>Templates</li><li>Findability</li><li>UX Writing</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Text Tools Presets</h3>
+          <p>Preset sets for shadow, stroke, perspective, and blend. Quick start with fine-tuning.</p>
+          <ul class="tags">
+            <li>Presets</li><li>Editor</li><li>Mobile</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Contact</h2>
+        <form id="contactForm" novalidate>
+          <label class="sr-only" for="email">Your email</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+          <button type="submit" id="sendBtn">Send</button>
+          <p id="message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Vahe Gasparyan. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
