@@ -1,92 +1,124 @@
+cat > index.html << 'EOF'
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vahe Gasparyan — Portfolio</title>
-  <meta name="description" content="Portfolio of product designer Vahe Gasparyan: text tools, typography, and templates.">
+  <title>TextFX Studio — Modern Text Playground</title>
+  <meta name="description" content="TextFX Studio is a conceptual playground for exploring modern text styles, presets, and layouts.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header and primary navigation -->
   <header class="site-header">
-    <div class="container">
-      <h1 class="site-title">Vahe Gasparyan</h1>
-      <p class="site-subtitle">Senior Product Designer · Text Systems · Picsart</p>
+    <div class="container header-inner">
+      <div class="branding">
+        <span class="logo-dot"></span>
+        <span class="logo-text">TextFX Studio</span>
+      </div>
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" class="nav-link nav-link--active">Home</a>
+        <a href="presets.html" class="nav-link">Presets</a>
+        <a href="playground.html" class="nav-link">Playground</a>
       </nav>
     </div>
   </header>
 
-  <!-- Main content -->
-  <main id="main-content">
-    <!-- About section -->
-    <section id="about" class="section" aria-labelledby="about-title">
-      <div class="container">
-        <h2 id="about-title">About</h2>
-        <p>I am a product designer with 12+ years of experience. I specialize in text editors, font discovery, and improving tool and template findability.</p>
-        <ul class="bullets">
-          <li>Focus areas: Text Choosers, Text Editing, Font List Representation.</li>
-          <li>Metrics: increase tool usage and preset application conversion.</li>
-        </ul>
+  <main>
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Concept demo</p>
+          <h1 class="hero-title">Modern text systems in one tiny web lab.</h1>
+          <p class="hero-subtitle">
+            TextFX Studio is a conceptual playground for exploring how presets, layouts, and simple interactions
+            can make working with text faster and more delightful.
+          </p>
+          <div class="hero-actions">
+            <a href="playground.html" class="btn btn-primary">Open Playground</a>
+            <a href="presets.html" class="btn btn-ghost">Browse Presets</a>
+          </div>
+        </div>
+        <div class="hero-preview">
+          <p class="hero-chip">Live Preview</p>
+          <div class="hero-preview-card">
+            <p class="hero-preview-label">Headline preset</p>
+            <p class="hero-preview-text">Make text work harder, not louder.</p>
+            <p class="hero-preview-meta">Preset: Bold · Tight · Left aligned</p>
+          </div>
+          <div class="hero-preview-card hero-preview-card--alt">
+            <p class="hero-preview-label">Caption preset</p>
+            <p class="hero-preview-text hero-preview-text--small">
+              Clear, quiet, and legible across any layout.
+            </p>
+            <p class="hero-preview-meta">Preset: Light · Spacious · Centered</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Projects section -->
-    <section id="projects" class="section section-alt" aria-labelledby="projects-title">
+    <section class="section section-alt">
       <div class="container">
-        <h2 id="projects-title">Projects</h2>
+        <h2 class="section-title">What lives inside TextFX Studio</h2>
+        <div class="feature-grid">
+          <article class="card">
+            <h3>Text presets</h3>
+            <p>
+              Ready-made combinations of size, weight, spacing, and alignment that you can quickly apply and tweak.
+            </p>
+            <ul class="tags">
+              <li>Headlines</li><li>Captions</li><li>Body</li>
+            </ul>
+          </article>
 
-        <article class="card">
-          <h3>Font Chooser UX</h3>
-          <p>Live font rendering for user text, improved navigation, tags, and styles.</p>
-          <ul class="tags">
-            <li>Typography</li><li>Discovery</li><li>Presets</li>
-          </ul>
-        </article>
+          <article class="card">
+            <h3>Playground</h3>
+            <p>
+              A focused space where you type text, pick a mood, and see instant visual feedback with no setup required.
+            </p>
+            <ul class="tags">
+              <li>Instant feedback</li><li>Safe to experiment</li>
+            </ul>
+          </article>
 
-        <article class="card">
-          <h3>Template Badging</h3>
-          <p>Badging system to help users pick templates by intent and genre. Faster selection and higher CTR.</p>
-          <ul class="tags">
-            <li>Templates</li><li>Findability</li><li>UX Writing</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <h3>Text Tools Presets</h3>
-          <p>Preset sets for shadow, stroke, perspective, and blend. Quick start with fine-tuning.</p>
-          <ul class="tags">
-            <li>Presets</li><li>Editor</li><li>Mobile</li>
-          </ul>
-        </article>
+          <article class="card">
+            <h3>Layouts</h3>
+            <p>
+              Simple examples of how a small set of styles can support different sections and page structures.
+            </p>
+            <ul class="tags">
+              <li>Sections</li><li>Hierarchy</li><li>Readability</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- Contact section -->
-    <section id="contact" class="section" aria-labelledby="contact-title">
+    <section class="section">
       <div class="container">
-        <h2 id="contact-title">Contact</h2>
-        <form id="contactForm" novalidate>
-          <label class="sr-only" for="email">Your email</label>
-          <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
-          <button type="submit" id="sendBtn">Send</button>
-          <p id="message" aria-live="polite"></p>
-        </form>
+        <h2 class="section-title">When to use a system like this</h2>
+        <div class="two-column">
+          <p>
+            TextFX Studio is not a full design tool. It is a small conceptual demo that shows how presets, constraints,
+            and good defaults can make content-first workflows feel lighter.
+          </p>
+          <ul class="bullets">
+            <li>When you want to prototype text-heavy screens quickly.</li>
+            <li>When you need to explain text styles to non-designers.</li>
+            <li>When you want a safe sandbox to test copy and tone.</li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
-    <div class="container">
-      <small>© 2025 Vahe Gasparyan. All rights reserved.</small>
+    <div class="container footer-inner">
+      <small>© 2025 TextFX Studio. Concept demo for learning HTML, CSS, and JavaScript.</small>
+      <small>Built as part of a coding practice series.</small>
     </div>
   </footer>
 
   <script src="script.js"></script>
 </body>
 </html>
+EOF

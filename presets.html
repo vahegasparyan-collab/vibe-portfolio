@@ -1,0 +1,104 @@
+cat > presets.html << 'EOF'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TextFX Studio — Presets</title>
+  <meta name="description" content="Browse text presets in TextFX Studio: headlines, captions, and body styles.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="branding">
+        <span class="logo-dot"></span>
+        <span class="logo-text">TextFX Studio</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="presets.html" class="nav-link nav-link--active">Presets</a>
+        <a href="playground.html" class="nav-link">Playground</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="page-title">Presets</h1>
+        <p class="section-intro">
+          Each preset combines font size, weight, spacing, and alignment into something you can apply in one step.
+        </p>
+
+        <div class="preset-grid">
+          <article class="card preset-card">
+            <h2 class="preset-name">Hero Headline</h2>
+            <p class="preset-sample preset-sample--hero">Make your first line unforgettable.</p>
+            <ul class="preset-meta">
+              <li>Size: 40–48 px</li>
+              <li>Weight: Bold</li>
+              <li>Line height: 1.2</li>
+              <li>Use for: main page titles</li>
+            </ul>
+          </article>
+
+          <article class="card preset-card">
+            <h2 class="preset-name">Section Title</h2>
+            <p class="preset-sample preset-sample--section">Clear labels for every block.</p>
+            <ul class="preset-meta">
+              <li>Size: 24–28 px</li>
+              <li>Weight: Semi-bold</li>
+              <li>Line height: 1.3</li>
+              <li>Use for: section headers</li>
+            </ul>
+          </article>
+
+          <article class="card preset-card">
+            <h2 class="preset-name">Body Copy</h2>
+            <p class="preset-sample preset-sample--body">Readable paragraphs for longer content.</p>
+            <ul class="preset-meta">
+              <li>Size: 15–18 px</li>
+              <li>Weight: Regular</li>
+              <li>Line height: 1.5–1.7</li>
+              <li>Use for: main content</li>
+            </ul>
+          </article>
+
+          <article class="card preset-card">
+            <h2 class="preset-name">Caption</h2>
+            <p class="preset-sample preset-sample--caption">Soft, quiet notes under visuals.</p>
+            <ul class="preset-meta">
+              <li>Size: 12–14 px</li>
+              <li>Weight: Regular or Light</li>
+              <li>Line height: 1.4</li>
+              <li>Use for: image credits, footnotes</li>
+            </ul>
+          </article>
+
+          <article class="card preset-card">
+            <h2 class="preset-name">Label Tag</h2>
+            <p class="preset-sample preset-sample--label">Tiny but still readable labels.</p>
+            <ul class="preset-meta">
+              <li>Size: 11–13 px</li>
+              <li>Weight: Medium</li>
+              <li>Letter spacing: +0.04em</li>
+              <li>Use for: chips, tags, filters</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© 2025 TextFX Studio. Concept demo for learning HTML, CSS, and JavaScript.</small>
+      <small>Preset values are examples, not strict rules.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+EOF
