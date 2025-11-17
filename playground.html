@@ -1,0 +1,95 @@
+cat > playground.html << 'EOF'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TextFX Studio — Playground</title>
+  <meta name="description" content="Type text, pick a mood and style, and see instant visual feedback in the TextFX Playground.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="branding">
+        <span class="logo-dot"></span>
+        <span class="logo-text">TextFX Studio</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="presets.html" class="nav-link">Presets</a>
+        <a href="playground.html" class="nav-link nav-link--active">Playground</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container playground-grid">
+        <div class="playground-controls">
+          <h1 class="page-title">Playground</h1>
+          <p class="section-intro">
+            Type a line of text, pick a mood and style, and see how it feels in the preview.
+          </p>
+
+          <label class="field">
+            <span class="field-label">Text</span>
+            <textarea id="pg-text-input" rows="3" class="field-input" placeholder="Type something meaningful here..."></textarea>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Mood</span>
+            <select id="pg-mood-select" class="field-input">
+              <option value="neutral">Neutral</option>
+              <option value="friendly">Friendly</option>
+              <option value="bold">Bold</option>
+              <option value="whisper">Whisper</option>
+              <option value="tech">Tech</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Size</span>
+            <select id="pg-size-select" class="field-input">
+              <option value="medium">Medium</option>
+              <option value="small">Small</option>
+              <option value="large">Large</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Alignment</span>
+            <select id="pg-align-select" class="field-input">
+              <option value="left">Left</option>
+              <option value="center">Center</option>
+              <option value="right">Right</option>
+            </select>
+          </label>
+
+          <button type="button" id="pg-reset-btn" class="btn btn-ghost">Reset to defaults</button>
+        </div>
+
+        <div class="playground-preview">
+          <p class="eyebrow">Live preview</p>
+          <div id="pg-output" class="pg-output pg-mood-neutral pg-size-medium pg-align-left">
+            Type something meaningful here...
+          </div>
+          <p id="pg-hint" class="pg-hint">
+            Tip: Try switching between <strong>Friendly</strong> and <strong>Tech</strong> to see how mood changes the feel.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© 2025 TextFX Studio. Playground built for practicing HTML, CSS, and JavaScript interactions.</small>
+      <small>No data is stored; everything happens in your browser.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+EOF
